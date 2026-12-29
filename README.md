@@ -1,6 +1,6 @@
 # South African Aviation Accident Analysis
 
-I wanted to know what the South African Civil Aviation Authority's (SACAA) published reports show about when and why things go wrong. I chose this project to build my data skills on real, messy data about a field I want to work in.
+I wanted to know what the South African Civil Aviation Authority's (SACAA) published reports show about when and why things go wrong. I chose this project to build my data skills on real, messy data in the aviation field.
 
 ## Key findings
 In my sample of 50 reports (41 accidents, 7 incidents, 2 serious incidents):
@@ -64,7 +64,7 @@ The scripts are in `scripts/`, the CSV files in `data/` and the images in `chart
 `sacaa_labelled.csv` holds the labels and `sacaa_analysis.csv` the final sample data.
 
 ## Running it
-I used AI assistance to write the code. To run it, install the libraries:
+To run it, install the libraries:
 
 ```
 pip install requests beautifulsoup4 pandas matplotlib pdfplumber
@@ -79,5 +79,5 @@ python ../scripts/sacaa_scraper.py
 
 New charts will be saved in `data/charts`. The SACAA website changes over time, so a new run may give different numbers.
 
-## About me
-I'm Thabiso, a data analyst.
+## Author
+Thabiso Ndebele.
