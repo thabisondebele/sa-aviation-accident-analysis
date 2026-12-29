@@ -1,0 +1,51 @@
+file,flight_phase,main_problem
+2002_01.pdf,Climb under tow,Loss of control - stall/spin
+2001_02.pdf,Climb after take-off,Fuel mismanagement
+2008_03.pdf,Landing,Loss of control - pilot error
+2002_04.pdf,Landing,Gear-up landing - pilot error
+2006_05.pdf,Climb after low-level ops,Loss of control - technique
+2021_06.pdf,Landing roll,Runway excursion - pilot technique
+2024_07.pdf,Landing,Hard landing - delayed flare
+2008_08.pdf,Take-off,Rotor RPM loss
+2003_09.pdf,Landing,Loss of directional control
+2000_10.pdf,Landing,Gear collapse - electrical
+2003_11.pdf,Climb after take-off,Loss of control - stall/spin
+2016_12.pdf,Cruise,Wire strike
+2015_13.pdf,Landing,Loss of directional control - ground loop
+2023_14.pdf,Landing - flare/touchdown,Loss of control - drift
+2023_15.pdf,Landing,Hard landing - tailwind
+2017_16.pdf,Climb,Engine failure
+2009_17.pdf,Landing,Bounced landing - porpoising
+2007_18.pdf,Climb after take-off,Loss of control - stall/spin
+2010_19.pdf,Landing,Loss of control - evasive action
+2003_20.pdf,Take-off roll,Loss of directional control
+2022_21.pdf,Landing,Gear collapse
+2008_22.pdf,Landing,Gear failure - mechanical
+2005_23.pdf,Take-off roll,Control cable failure
+2019_24.pdf,Approach - final,Engine failure
+2002_25.pdf,Climb after take-off,Fuel starvation - maintenance
+2008_26.pdf,Cruise,Structural failure - corrosion
+2023_27.pdf,Landing,Nose gear failure - hard landing
+2022_28.pdf,Cruise - return to base,Drone collision - pilot lost concentration
+2021_29.pdf,Cruise - night,Mid-air collision
+2008_30.pdf,Parachute exit/deployment,Parachute deployment failure
+2022_31.pdf,Landing roll,Loss of directional control - unstable approach
+2005_32.pdf,Cruise,Bird strike
+2018_33.pdf,Approach - mountain landing,Weather - windshear/downdraught
+2023_34.pdf,Low-level ops - crop spraying,Engine failure - fuel exhaustion
+2004_35.pdf,Climb after take-off,Engine failure - overheating
+2003_36.pdf,Low-level ops - mountain hover,Weather - downdraught
+2014_37.pdf,Training exercise - simulated emergency,Loss of control - insufficient height
+2015_38.pdf,Take-off,Rotor hub bar failure - bolt fatigue
+2014_39.pdf,Cruise,Engine fire/stoppage
+2010_40.pdf,Take-off roll,Loss of directional control - surface/wind
+2010_41.pdf,Cruise,Propeller failure
+2010_42.pdf,Cruise - night,CFIT - disorientation after sunset
+2010_43.pdf,Approach,Gear failure - manual extension
+2015_44.pdf,Cruise,Engine stoppage - carb ice
+2011_45.pdf,Approach,Rotor RPM loss - autorotation
+2011_46.pdf,Approach,Gear failure - maintenance
+2010_47.pdf,Cruise,Fuel exhaustion
+2015_48.pdf,Go-around,Loss of control - low energy
+2017_49.pdf,Cruise,Engine failure - undetermined
+2017_50.pdf,Take-off roll,Loss of directional control - wind gust
